@@ -38,7 +38,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
   <script src="https://kit.fontawesome.com/a860a211d3.js" crossorigin="anonymous"></script>
 
-  <link rel="stylesheet" href="assets/css/theme-luka.css?v=5">
+  <link rel="stylesheet" href="assets/css/theme-luka.css?v=6">
 </head>
 
 <body class="theme-luka">
@@ -132,51 +132,94 @@
         </div>
       </div>
 
-      <!-- Projects -->
+      <!-- Projects
+           Each .work-item = cover on the left, details on the right.
+           - Cover: put an image at assets/projects/<name>/cover.jpg (16:10 works best), then
+             replace the <div class="work-ph">…</div> with
+             <img src="assets/projects/<name>/cover.jpg" alt="…">
+           - Links: add <a> tags inside .work-links, e.g.
+             <a href="assets/projects/<name>/slides.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-powerpoint"></i>簡報</a>
+             Separate links with <span class="sep">·</span>. Delete .work-links if there are none yet. -->
       <div class="section" id="projects">
         <h2 class="section-title">研究與專案</h2>
         <div class="section-body">
-          <div class="project-grid">
+          <div class="work-list">
 
-            <div class="project-card featured">
-              <div class="project-head">
-                <span class="project-title">青年族群京劇短影音接觸與觀看興趣研究</span>
+            <article class="work-item">
+              <div class="work-thumb">
+                <span class="work-badge">研究專案 · 2024–2026</span>
+                <div class="work-ph"><i class="fa-solid fa-masks-theater"></i></div>
               </div>
-              <p class="project-desc"><em>研究專案｜2024 – 2026</em><br>
-              探討非戲曲迷接觸京劇的障礙，以及短影音的內容呈現如何影響觀看興趣。赴劇團進行兩段觀摩與實習研究；以 158 份前期問卷整理接觸障礙，再以 14 部傳統、改編與其他類型影片混合播放，招募 40 位受試者分兩組比較原版與改編版的即時反應。結果顯示，改編版的呈現方式有助於降低接觸障礙、提升觀看興趣。</p>
-            </div>
+              <div class="work-body">
+                <h3 class="work-title">青年族群京劇短影音接觸與觀看興趣研究</h3>
+                <p class="work-meta">研究者｜赴劇團觀摩與實習研究</p>
+                <ul class="work-points">
+                  <li>探討非戲曲迷接觸京劇的障礙，以及短影音的內容呈現如何影響觀看興趣。</li>
+                  <li>以 158 份前期問卷整理接觸障礙；再以 14 部傳統、改編與其他類型影片混合播放，招募 40 位受試者分兩組比較即時反應。</li>
+                  <li>結果顯示，改編版的呈現方式有助於降低接觸障礙、提升觀看興趣。</li>
+                </ul>
+              </div>
+            </article>
 
-            <div class="project-card featured">
-              <div class="project-head">
-                <span class="project-title">ChronoStack：基於深度學習與集成學習的多尺度加密貨幣價格預測</span>
+            <article class="work-item">
+              <div class="work-thumb">
+                <span class="work-badge">研究專案 · 2026–</span>
+                <div class="work-ph"><i class="fa-solid fa-chart-line"></i></div>
               </div>
-              <p class="project-desc"><em>研究專案｜2026 至今｜論文完稿與投稿準備中</em><br>
-              建構三個並行的 LSTM 編碼器，分別輸入 192／96／48 小時的歷史序列，以時間注意力機制聚焦關鍵時段，再經 Stacking 集成輸出未來 32 小時價格。已在 Global Technology and Cryptocurrency Volatility 與 S&amp;P 500 資料集完成模型對比與消融實驗，初步結果在 MSE、MAE 與預測穩定性上優於所選基準模型。</p>
-            </div>
+              <div class="work-body">
+                <h3 class="work-title">ChronoStack：基於深度學習與集成學習的多尺度加密貨幣價格預測</h3>
+                <p class="work-meta">研究者｜<span class="work-status">論文完稿與投稿準備中</span></p>
+                <ul class="work-points">
+                  <li>三個並行 LSTM 編碼器分別輸入 192／96／48 小時序列，以時間注意力聚焦關鍵時段，再經 Stacking 集成預測未來 32 小時價格。</li>
+                  <li>在 Global Technology and Cryptocurrency Volatility 與 S&amp;P 500 資料集完成模型對比與消融實驗，MSE、MAE 與預測穩定性優於所選基準模型。</li>
+                </ul>
+              </div>
+            </article>
 
-            <div class="project-card">
-              <div class="project-head">
-                <span class="project-title">寵物智慧項圈</span>
+            <article class="work-item">
+              <div class="work-thumb">
+                <span class="work-badge">品牌行銷 · 2025</span>
+                <div class="work-ph"><i class="fa-solid fa-mug-hot"></i></div>
               </div>
-              <p class="project-desc"><em>行銷與公關負責人｜校內創業競賽前三名｜2024</em><br>
-              透過訪談與問卷了解上班族飼主需求，進行市場需求分析、產品定位與價值主張規劃，提出以健康數據監測及早發現異常徵兆的智慧項圈方案。</p>
-            </div>
+              <div class="work-body">
+                <h3 class="work-title">六韻味茶品牌定位與形象改造</h3>
+                <p class="work-meta">品牌行銷專案｜專案預算約新臺幣 15 萬元</p>
+                <ul class="work-points">
+                  <li>參與品牌定位與形象改造，設計手搖飲品牌人物形象，並以展覽呈現更新後的品牌概念。</li>
+                  <li>規劃線上集點活動增加回訪誘因；參與形象廣告拍攝與製作。</li>
+                </ul>
+              </div>
+            </article>
 
-            <div class="project-card">
-              <div class="project-head">
-                <span class="project-title">荒野保護協會線上募款專案</span>
+            <article class="work-item">
+              <div class="work-thumb">
+                <span class="work-badge">募款專案 · 2025</span>
+                <div class="work-ph"><i class="fa-solid fa-tree"></i></div>
               </div>
-              <p class="project-desc"><em>規劃與執行｜2025</em><br>
-              規劃募款網站原型、受眾溝通內容與募資訊息，並參與 Meta 廣告投放；廣告投入約新臺幣 3 萬元，募款總額約 5 萬元。</p>
-            </div>
+              <div class="work-body">
+                <h3 class="work-title">荒野保護協會線上募款專案</h3>
+                <p class="work-meta">規劃與執行</p>
+                <ul class="work-points">
+                  <li>規劃募款網站原型、受眾溝通內容與募資訊息，並參與 Meta 廣告投放。</li>
+                  <li>廣告投入約新臺幣 3 萬元，募款總額約 5 萬元。</li>
+                </ul>
+              </div>
+            </article>
 
-            <div class="project-card featured">
-              <div class="project-head">
-                <span class="project-title">六韻味茶品牌定位與形象改造</span>
+            <article class="work-item">
+              <div class="work-thumb">
+                <span class="work-badge">創業競賽 · 2024</span>
+                <div class="work-ph"><i class="fa-solid fa-paw"></i></div>
               </div>
-              <p class="project-desc"><em>品牌行銷專案｜2025</em><br>
-              參與品牌定位與形象改造，設計手搖飲品牌人物形象並以展覽呈現新品牌概念；規劃線上集點活動以增加回訪誘因，並參與形象廣告拍攝與製作（專案預算約新臺幣 15 萬元）。</p>
-            </div>
+              <div class="work-body">
+                <h3 class="work-title">寵物智慧項圈</h3>
+                <p class="work-meta">行銷與公關負責人｜<span class="work-status">校內創業競賽前三名</span></p>
+                <ul class="work-points">
+                  <li>透過訪談與問卷了解上班族飼主需求，進行市場需求分析、產品定位與價值主張規劃。</li>
+                  <li>提出以健康數據監測、及早發現異常徵兆的智慧項圈方案，整合產品構想與商業分析完成提案。</li>
+                </ul>
+              </div>
+            </article>
 
           </div>
         </div>
