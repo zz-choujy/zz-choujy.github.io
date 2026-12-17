@@ -88,7 +88,17 @@
 
         <!-- Visitor map (MapMyVisitors) -->
         <div class="visitor-map">
-          <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=1jYUB5BZ3XHNR0mrNiUsfcx9b7FisPBmjHQ7gSHP9vI&amp;cl=c2714f&amp;co=faf9f7&amp;ct=3d3929&amp;cmo=e8605a&amp;cmn=7ed957&amp;w=260"></script>
+          <!-- Only load (and count visits) on the live site, not on local previews -->
+          <script>
+            (function () {
+              if (location.hostname !== 'zz-choujy.github.io') return;
+              var s = document.createElement('script');
+              s.type = 'text/javascript';
+              s.id = 'mapmyvisitors';
+              s.src = 'https://mapmyvisitors.com/map.js?d=1jYUB5BZ3XHNR0mrNiUsfcx9b7FisPBmjHQ7gSHP9vI&cl=c2714f&co=faf9f7&ct=3d3929&cmo=e8605a&cmn=7ed957&w=260';
+              document.currentScript.parentNode.appendChild(s);
+            })();
+          </script>
         </div>
       </div>
 
