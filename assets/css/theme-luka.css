@@ -981,3 +981,21 @@ body.theme-luka .nav-left {
     padding: 6px 8px;
   }
 }
+
+/* Certificate link next to an award */
+body.theme-luka .cert-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 6px;
+  padding: 1px 8px;
+  font-size: 12.5px;
+  border-radius: 6px;
+  background-color: var(--luka-accent-soft);
+  color: var(--luka-accent-text);
+  white-space: nowrap;
+  vertical-align: 1px;
+}
+body.theme-luka .cert-link:hover {
+  background-color: var(--luka-border);
+}
