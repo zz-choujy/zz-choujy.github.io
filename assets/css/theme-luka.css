@@ -927,3 +927,17 @@ body.theme-luka .template-credit {
 }
 
 body.theme-luka .award-icon i { color: var(--luka-accent); font-size: 15px; }
+
+/* Visitor map widget in the sidebar */
+body.theme-luka .visitor-map {
+  width: 100%;
+  max-width: 240px;
+  margin: 18px auto 0;
+  overflow: hidden;
+}
+body.theme-luka .visitor-map img,
+body.theme-luka .visitor-map canvas,
+body.theme-luka .visitor-map iframe {
+  max-width: 100%;
+  height: auto;
+}
