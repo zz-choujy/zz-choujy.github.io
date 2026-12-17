@@ -999,3 +999,11 @@ body.theme-luka .cert-link {
 body.theme-luka .cert-link:hover {
   background-color: var(--luka-border);
 }
+
+/* English name under the Chinese name */
+body.theme-luka .site-name-en {
+  letter-spacing: 0.06em;
+  margin-left: 0;
+  font-family: var(--luka-font-serif);
+  font-size: 16px;
+}
